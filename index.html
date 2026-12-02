@@ -20,60 +20,73 @@
 
 <!-- Navigation Bar -->
 <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
-    <div class="container d-flex justify-content-between">
-        <a class="navbar-brand" href="#">IHTC 2024</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav">
-                <li class="nav-item">
-                    <a class="nav-link" href="#section1">Home</a>
-                </li>				
-                <li class="nav-item">
-                    <a class="nav-link" href="#section2">Dates</a>
-                </li>
+	<div class="container d-flex justify-content-between">
+		<a class="navbar-brand" href="#">IHTC 2024</a>
+		<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+			aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+			<span class="navbar-toggler-icon"></span>
+		</button>
+		<div class="collapse navbar-collapse" id="navbarNav">
+			<ul class="navbar-nav me-auto">
 				<li class="nav-item">
-                    <a class="nav-link" href="#section7">Submission</a>
-                </li>
+					<a class="nav-link" href="#section2">Dates</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="#section7">Submission</a>
+				</li>
 				<li class="nav-item">
 					<a class="nav-link" href="#section8">Conferences</a>
 				</li>
-				<li class="nav-item">
-					<a class="nav-link" href="#section12">S.I.</a>
+				<li><a class="nav-link" href="#section12">S.I.</a>
 				</li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#section3">Instances</a>
-                </li>
-				<li class="nav-item">
-                    <a class="nav-link" href="#section4">Validator</a>
-                </li>
-				<li class="nav-item">
-					<a class="nav-link" href="#section10">Teams</a>
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+						aria-expanded="false">
+						Specs
+					</a>
+					<ul class="dropdown-menu">
+						<li><a class="dropdown-item" href="#section5">File Format</a></li>
+						<li><a class="dropdown-item" href="#section4">Validator</a></li>
+						<li><a class="dropdown-item" href="#section3">Instances</a></li>
+					</ul>
 				</li>
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+						aria-expanded="false">
+						Results
+					</a>
+					<ul class="dropdown-menu">
+						<li><a class="dropdown-item" href="#section10">Teams</a></li>
+						<li><a class="dropdown-item" href="#section11">Ranking</a></li>
+						<li><a class="dropdown-item" href="#section9">Results</a></li>
+					</ul>
+				</li>
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+						aria-expanded="false">
+						About
+					</a>
+					<ul class="dropdown-menu">
+						<li><a class="dropdown-item" href="#section1a">Organisers</a></li>
+						<li><a class="dropdown-item" href="#section1b">Sponsors</a></li>
+						<li><a class="dropdown-item" href="#section6">Contact</a></li>
+					</ul>
+				</li>
+			</ul>
+			<ul class="navbar-nav ms-auto">
 				<li class="nav-item">
-                    <a class="nav-link" href="#section9">Results</a>
-                </li>
-				<li class="nav-item">
-                    <a class="nav-link" href="#section11">Ranking</a>
-                </li>
-				<li class="nav-item">
-                    <a class="nav-link" href="#section5">File formats</a>
-                </li>
-				<li class="nav-item">
-                    <a class="nav-link" href="#section1a">Organizers</a>
-                </li>
-				<li class="nav-item">
-                    <a class="nav-link" href="#section1b">Sponsors</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#section6">Contact</a>
-                </li>
-            </ul>
-        </div>
-    </div>
+					<a class="nav-link" href="ihtp/index.html">IHTP&rarr;</a>
+				</li>
+			</ul>
+		</div>
+	</div>
 </nav>
 
+<!-- Top arrow -->
+<a href="#section1" class="btn btn-primary rounded-pill shadow position-fixed bottom-0 end-0 m-4 px-3 py-2 fw-semibold"
+	style="z-index: 1030;" aria-label="Back to top">
+	&uarr; Top
+</a>
 <!-- Content Sections -->
 <div class="container">
     <section id="section1" class="my-5">
@@ -88,7 +101,7 @@
 		<div class="alert alert-warning" role="alert">
 		<p>The final results are now available! You can view the <a href="#section10"> winners</a>, the complete <a href="#section11"> rankings</a> and the <a href="#section9">best solutions</a> found on both the public and hidden datasets.</p>
 		</div>
-		<p>We have added a <a href="ihtp/index.html">page</a> containing all information, results and resources related to the Integrated Healthcare Timetabling Problem (IHTP) that go beyond the scope of the IHTC-2024 competition.</p>
+		<p>We have added the <a href="ihtp/index.html">IHTP</a> page containing all information, results and resources related to the Integrated Healthcare Timetabling Problem (IHTP) that go beyond the scope of the IHTC-2024 competition.</p>
 	</section>
     <section id="section2" class="my-5">
         <h2>Dates</h2>
